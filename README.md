@@ -6,7 +6,7 @@ Built with:
 
 - **React 18**
 - **React Router**
-- **Material UI (MUI)**
+- **Material UI**
 - **Axios**
 - **JWT Auth Storage**
 - **Responsive Design**
